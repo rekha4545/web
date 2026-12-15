@@ -1,0 +1,1 @@
+Open index.html to preview. Upload all six HTML pages to the root of your GitHub Pages repository. Scroll on Home for layered cards; select numbered arc controls to explore. Existing flip cards and navigation retained. No external animation library required.
